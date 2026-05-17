@@ -1,0 +1,1222 @@
+{
+    "investors": [
+        {
+            "investorId": "INV-001",
+            "basicInfo": {
+                "fullName": "Burak Öztürk",
+                "investorType": "Melek Yatırımcı"
+            },
+            "investorProfile": {
+                "bio": "Finansal geçmişi ve FinTech sektörüne olan ilgisiyle, Burak Öztürk finansal inovasyonun öncüsü olmak istiyor.",
+                "professionalBackground": [
+                    "Finans Teknolojileri (FinTech)",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 11,
+                "investmentMotivation": "",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "Finans Teknolojileri (FinTech)"
+                ],
+                "excludedSectors": [
+                    "Derin Teknoloji (DeepTech)"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 122476
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 6,
+                "portfolioSectors": [
+                    "Finans Teknolojileri (FinTech)"
+                ],
+                "hasExitExperience": true,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 70,
+                "minimumInvestmentReadinessScore": 75,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 86,
+                "strategicFitScore": 79,
+                "riskCompatibilityScore": 81,
+                "reliabilityScore": 90,
+                "profileCompletenessScore": 97,
+                "activityScore": 72,
+                "responseRateScore": 91
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        },
+        {
+            "investorId": "INV-002",
+            "basicInfo": {
+                "fullName": "Mehmet Öztürk",
+                "investorType": "Kurumsal VC"
+            },
+            "investorProfile": {
+                "bio": "* Mehmet Öztürk, Sağlık Teknolojileri alanında güçlü bir finansal geçmişe sahip tecrübeli bir yatırımcıdır.",
+                "professionalBackground": [
+                    "Sağlık Teknolojileri",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 12,
+                "investmentMotivation": "*  Erken aşamada ölçeklenebilir işler destekleyerek geleceğin sağlık sektörünü şekillendirmek istiyorum.",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "Sağlık Teknolojileri"
+                ],
+                "excludedSectors": [
+                    "Eğitim Teknolojileri"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 104533
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 6,
+                "portfolioSectors": [
+                    "Sağlık Teknolojileri"
+                ],
+                "hasExitExperience": false,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 72,
+                "minimumInvestmentReadinessScore": 75,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 82,
+                "strategicFitScore": 76,
+                "riskCompatibilityScore": 84,
+                "reliabilityScore": 94,
+                "profileCompletenessScore": 100,
+                "activityScore": 80,
+                "responseRateScore": 88
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        },
+        {
+            "investorId": "INV-003",
+            "basicInfo": {
+                "fullName": "Seda Kaya",
+                "investorType": "Yatırım Ağı Temsilcisi"
+            },
+            "investorProfile": {
+                "bio": "* Seda Kaya, eğitim teknolojilerine olan tutkusuyla yola çıkan ve uzun yıllara dayanan finansal deneyimiyle bu alanda büyüyen girişimleri desteklemek için özenli bir yatırım stratejisi geliştiren bir melek yatırımcıdır.",
+                "professionalBackground": [
+                    "Eğitim Teknolojileri",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 11,
+                "investmentMotivation": "",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "Eğitim Teknolojileri"
+                ],
+                "excludedSectors": [
+                    "Sağlık Teknolojileri"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 178528
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 5,
+                "portfolioSectors": [
+                    "Eğitim Teknolojileri"
+                ],
+                "hasExitExperience": false,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 70,
+                "minimumInvestmentReadinessScore": 78,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 81,
+                "strategicFitScore": 76,
+                "riskCompatibilityScore": 80,
+                "reliabilityScore": 94,
+                "profileCompletenessScore": 96,
+                "activityScore": 78,
+                "responseRateScore": 81
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        },
+        {
+            "investorId": "INV-004",
+            "basicInfo": {
+                "fullName": "Can Demir",
+                "investorType": "Melek Yatırımcı"
+            },
+            "investorProfile": {
+                "bio": "E-ticaret ve pazaryeri sektöründe uzun yıllara dayanan deneyimiyle Can Demir, finansal başarılarıyla dikkat çeken bir melek yatırımcısıdır.",
+                "professionalBackground": [
+                    "E-ticaret ve Pazaryeri",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 10,
+                "investmentMotivation": "Erken aşamada ölçeklenebilir işlere yatırım yaparak, girişimci ruhunun hayallerini gerçeğe dönüştürmelerine yardımcı olmak istiyor.",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "E-ticaret ve Pazaryeri"
+                ],
+                "excludedSectors": [
+                    "Sağlık Teknolojileri"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 151511
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 4,
+                "portfolioSectors": [
+                    "E-ticaret ve Pazaryeri"
+                ],
+                "hasExitExperience": false,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 72,
+                "minimumInvestmentReadinessScore": 79,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 87,
+                "strategicFitScore": 75,
+                "riskCompatibilityScore": 80,
+                "reliabilityScore": 95,
+                "profileCompletenessScore": 95,
+                "activityScore": 77,
+                "responseRateScore": 90
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        },
+        {
+            "investorId": "INV-005",
+            "basicInfo": {
+                "fullName": "Furkan Koç",
+                "investorType": "VC (Girişim Sermayesi)"
+            },
+            "investorProfile": {
+                "bio": "Furkan Koç, yılların getirdiği finansal tecrübesiyle ve SaaS sektörüne olan tutkusuyla, girişimcilere büyüme yolculuklarında rehberlik ediyor.",
+                "professionalBackground": [
+                    "SaaS (Hizmet olarak Yazılım)",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 9,
+                "investmentMotivation": "",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "SaaS (Hizmet olarak Yazılım)"
+                ],
+                "excludedSectors": [
+                    "Yapay Zeka"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 163313
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 4,
+                "portfolioSectors": [
+                    "SaaS (Hizmet olarak Yazılım)"
+                ],
+                "hasExitExperience": true,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 74,
+                "minimumInvestmentReadinessScore": 76,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 81,
+                "strategicFitScore": 75,
+                "riskCompatibilityScore": 85,
+                "reliabilityScore": 91,
+                "profileCompletenessScore": 90,
+                "activityScore": 83,
+                "responseRateScore": 81
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        },
+        {
+            "investorId": "INV-006",
+            "basicInfo": {
+                "fullName": "Furkan Çelik",
+                "investorType": "Yatırım Ağı Temsilcisi"
+            },
+            "investorProfile": {
+                "bio": "Furkan Çelik, yılların tecrübesiyle biriktirdiği finansal bilgi ve Yapay Zeka sektörüne olan tutkusuyla dikkat çekiyor.",
+                "professionalBackground": [
+                    "Yapay Zeka",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 8,
+                "investmentMotivation": "",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "Yapay Zeka"
+                ],
+                "excludedSectors": [
+                    "Tarım Teknolojileri"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 180423
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 4,
+                "portfolioSectors": [
+                    "Yapay Zeka"
+                ],
+                "hasExitExperience": false,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 71,
+                "minimumInvestmentReadinessScore": 77,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 80,
+                "strategicFitScore": 83,
+                "riskCompatibilityScore": 77,
+                "reliabilityScore": 91,
+                "profileCompletenessScore": 94,
+                "activityScore": 85,
+                "responseRateScore": 86
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        },
+        {
+            "investorId": "INV-007",
+            "basicInfo": {
+                "fullName": "Ece Çetin",
+                "investorType": "VC (Girişim Sermayesi)"
+            },
+            "investorProfile": {
+                "bio": "Finansal geçmişi ve Web3 & Blockchain uzmanlığıyla güçlenen Ece Çetin, orta risk alma seviyesiyle girişimleri büyümelerine yardımcı olmak hedefliyor.",
+                "professionalBackground": [
+                    "Web3 & Blockchain",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 6,
+                "investmentMotivation": "",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "Web3 & Blockchain"
+                ],
+                "excludedSectors": [
+                    "Oyun"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 131236
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 8,
+                "portfolioSectors": [
+                    "Web3 & Blockchain"
+                ],
+                "hasExitExperience": true,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 72,
+                "minimumInvestmentReadinessScore": 79,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 86,
+                "strategicFitScore": 82,
+                "riskCompatibilityScore": 77,
+                "reliabilityScore": 86,
+                "profileCompletenessScore": 92,
+                "activityScore": 77,
+                "responseRateScore": 91
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        },
+        {
+            "investorId": "INV-008",
+            "basicInfo": {
+                "fullName": "Ahmet Aksoy",
+                "investorType": "Kurumsal VC"
+            },
+            "investorProfile": {
+                "bio": "Ahmet Aksoy, uzun yıllar boyunca finansal piyasalar deneyimini Temiz Enerji ve İklim sektörüne odaklayarak geleceği şekillendirmeyi amaçlayan bir Kurumsal VC olarak kullanıyor.",
+                "professionalBackground": [
+                    "Temiz Enerji ve İklim",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 6,
+                "investmentMotivation": "",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "Temiz Enerji ve İklim"
+                ],
+                "excludedSectors": [
+                    "Tarım Teknolojileri"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 146805
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 7,
+                "portfolioSectors": [
+                    "Temiz Enerji ve İklim"
+                ],
+                "hasExitExperience": true,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 71,
+                "minimumInvestmentReadinessScore": 76,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 80,
+                "strategicFitScore": 76,
+                "riskCompatibilityScore": 75,
+                "reliabilityScore": 90,
+                "profileCompletenessScore": 98,
+                "activityScore": 83,
+                "responseRateScore": 85
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        },
+        {
+            "investorId": "INV-009",
+            "basicInfo": {
+                "fullName": "Zeynep Şahin",
+                "investorType": "Kurumsal VC"
+            },
+            "investorProfile": {
+                "bio": "* Zeynep Şahin, yıllardır finansal piyasalarda tecrübe kazanmış ve özellikle Tarım Teknolojileri sektöründe başarılı yatırımlar gerçekleştiren bir Kurumsal VC'dir.",
+                "professionalBackground": [
+                    "Tarım Teknolojileri",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 9,
+                "investmentMotivation": "",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "Tarım Teknolojileri"
+                ],
+                "excludedSectors": [
+                    "Sağlık Teknolojileri"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 137654
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 8,
+                "portfolioSectors": [
+                    "Tarım Teknolojileri"
+                ],
+                "hasExitExperience": false,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 70,
+                "minimumInvestmentReadinessScore": 77,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 80,
+                "strategicFitScore": 85,
+                "riskCompatibilityScore": 77,
+                "reliabilityScore": 95,
+                "profileCompletenessScore": 94,
+                "activityScore": 78,
+                "responseRateScore": 83
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        },
+        {
+            "investorId": "INV-010",
+            "basicInfo": {
+                "fullName": "Tolga Kılıç",
+                "investorType": "VC (Girişim Sermayesi)"
+            },
+            "investorProfile": {
+                "bio": "Tolga Kılıç, derin teknolojideki potansiyeli görme ve finanse etme birikimini yansıtan uzun yıllara dayanan finansal deneyime sahip, Derin Teknoloji alanına odaklı bir VC'dir.",
+                "professionalBackground": [
+                    "Derin Teknoloji (DeepTech)",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 7,
+                "investmentMotivation": "",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "Derin Teknoloji (DeepTech)"
+                ],
+                "excludedSectors": [
+                    "Gayrimenkul Teknolojileri"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 153076
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 7,
+                "portfolioSectors": [
+                    "Derin Teknoloji (DeepTech)"
+                ],
+                "hasExitExperience": false,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 70,
+                "minimumInvestmentReadinessScore": 77,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 84,
+                "strategicFitScore": 85,
+                "riskCompatibilityScore": 75,
+                "reliabilityScore": 88,
+                "profileCompletenessScore": 94,
+                "activityScore": 74,
+                "responseRateScore": 83
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        },
+        {
+            "investorId": "INV-011",
+            "basicInfo": {
+                "fullName": "Elif Şahin",
+                "investorType": "Melek Yatırımcı"
+            },
+            "investorProfile": {
+                "bio": "Elif Şahin, oyun sektöründe uzun yıllara dayanan deneyim ve finansal bilgi birikimiyle, bu alanda büyüyen girişimleri desteklemek için var gücüyle çalışan bir melek yatırımcıdır.",
+                "professionalBackground": [
+                    "Oyun",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 8,
+                "investmentMotivation": "",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "Oyun"
+                ],
+                "excludedSectors": [
+                    "Web3 & Blockchain"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 104600
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 7,
+                "portfolioSectors": [
+                    "Oyun"
+                ],
+                "hasExitExperience": false,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 70,
+                "minimumInvestmentReadinessScore": 79,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 81,
+                "strategicFitScore": 84,
+                "riskCompatibilityScore": 85,
+                "reliabilityScore": 85,
+                "profileCompletenessScore": 96,
+                "activityScore": 72,
+                "responseRateScore": 88
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        },
+        {
+            "investorId": "INV-012",
+            "basicInfo": {
+                "fullName": "Ece Arslan",
+                "investorType": "Yatırım Ağı Temsilcisi"
+            },
+            "investorProfile": {
+                "bio": "Bu yatırımcı, Gayrimenkul Teknolojileri alanında uzmanlaşmış uzun yılların deneyimine sahip, finansal alanda başarılı bir geçmişe sahip olup, bu sektördeki büyümeyi desteklemek amacıyla yatırım yapıyor.",
+                "professionalBackground": [
+                    "Gayrimenkul Teknolojileri",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 8,
+                "investmentMotivation": "",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "Gayrimenkul Teknolojileri"
+                ],
+                "excludedSectors": [
+                    "Web3 & Blockchain"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 132974
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 4,
+                "portfolioSectors": [
+                    "Gayrimenkul Teknolojileri"
+                ],
+                "hasExitExperience": false,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 75,
+                "minimumInvestmentReadinessScore": 75,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 87,
+                "strategicFitScore": 82,
+                "riskCompatibilityScore": 78,
+                "reliabilityScore": 85,
+                "profileCompletenessScore": 100,
+                "activityScore": 76,
+                "responseRateScore": 92
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        },
+        {
+            "investorId": "INV-013",
+            "basicInfo": {
+                "fullName": "Hakan Aksoy",
+                "investorType": "VC (Girişim Sermayesi)"
+            },
+            "investorProfile": {
+                "bio": "* **Bu yatırımcı, uzun yıllar boyunca finans sektöründe görev alarak edindiği tecrübeler ve Ulaşım ve Lojistik sektörüne olan tutkusuyla şirketleri bu alanda büyütmeye odaklanıyor.**",
+                "professionalBackground": [
+                    "Ulaşım ve Lojistik",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 9,
+                "investmentMotivation": "",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "Ulaşım ve Lojistik"
+                ],
+                "excludedSectors": [
+                    "Temiz Enerji ve İklim"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 116914
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 6,
+                "portfolioSectors": [
+                    "Ulaşım ve Lojistik"
+                ],
+                "hasExitExperience": false,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 73,
+                "minimumInvestmentReadinessScore": 77,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 82,
+                "strategicFitScore": 84,
+                "riskCompatibilityScore": 83,
+                "reliabilityScore": 86,
+                "profileCompletenessScore": 100,
+                "activityScore": 75,
+                "responseRateScore": 81
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        },
+        {
+            "investorId": "INV-014",
+            "basicInfo": {
+                "fullName": "Öykü Kılıç",
+                "investorType": "Kurumsal VC"
+            },
+            "investorProfile": {
+                "bio": "* Öykü Kılıç, 10 yılı aşkın finansal tecrübesiyle ve Siber Güvenlik alanına olan derin ilgisini birleştiren tecrübeli bir Kurumsal VC yatırımcısıdır.",
+                "professionalBackground": [
+                    "Siber Güvenlik",
+                    "Finansal Denetim",
+                    "B2B Satış Yönetimi"
+                ],
+                "experienceYears": 8,
+                "investmentMotivation": "* Ölçeklenebilir işlere erken aşamada destek olmak ve geleceğin siber güvenlik liderlerini yetiştirmek için tutkulu.",
+                "mentorshipAvailable": true
+            },
+            "investmentPreferences": {
+                "preferredSectors": [
+                    "Siber Güvenlik"
+                ],
+                "excludedSectors": [
+                    "Web3 & Blockchain"
+                ],
+                "preferredStages": [
+                    "Tohum Öncesi",
+                    "Tohum"
+                ],
+                "preferredBusinessModels": [
+                    "B2B SaaS",
+                    "Abonelik",
+                    "Pazaryeri"
+                ],
+                "preferredCustomerSegments": [
+                    "B2B",
+                    "B2B2C"
+                ]
+            },
+            "financialCapacity": {
+                "minInvestment": 50000,
+                "maxInvestment": 250000,
+                "currency": "TRY",
+                "preferredEquityRange": "5-15%",
+                "followOnInvestmentPotential": true,
+                "averageTicketSize": 195229
+            },
+            "riskStrategyProfile": {
+                "riskAppetite": "Orta",
+                "investmentStyle": "Balanced",
+                "decisionSpeed": "2-4 hafta",
+                "preferredReturnHorizon": "3-5 yıl",
+                "requiresTraction": true,
+                "requiresRevenue": false
+            },
+            "portfolioExperience": {
+                "hasPreviousInvestments": true,
+                "previousInvestmentCount": 8,
+                "portfolioSectors": [
+                    "Siber Güvenlik"
+                ],
+                "hasExitExperience": true,
+                "averageHoldingPeriod": "3-5 yıl"
+            },
+            "matchingRules": {
+                "minimumPitchQualityScore": 74,
+                "minimumInvestmentReadinessScore": 78,
+                "maximumRiskLevel": "Orta",
+                "requiresBudgetPlan": true,
+                "requiresMVP": true,
+                "requiresRevenue": false
+            },
+            "aiInvestorAnalysis": {
+                "investorIntentScore": 80,
+                "strategicFitScore": 82,
+                "riskCompatibilityScore": 85,
+                "reliabilityScore": 92,
+                "profileCompletenessScore": 95,
+                "activityScore": 75,
+                "responseRateScore": 82
+            },
+            "metadata": {
+                "createdAt": "2026-05-17",
+                "lastUpdatedAt": "2026-05-17",
+                "dataSource": "user_input",
+                "isActive": true
+            }
+        }
+    ]
+}
