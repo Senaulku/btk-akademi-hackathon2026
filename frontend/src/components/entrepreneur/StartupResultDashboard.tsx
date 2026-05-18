@@ -122,6 +122,34 @@ export function StartupResultDashboard() {
         </div>
       </div>
 
+      {data.geminiBriefing && (
+        <div className="mt-8 rounded-2xl border border-cyan-100 bg-gradient-to-br from-cyan-50 to-white p-6 shadow-sm">
+          <h2 className="text-lg font-bold text-slate-900">
+            AI Yatırımcı Brifingi
+            {data.geminiBriefing.source === "gemini" ? " (Gemini)" : " (Lokal özet)"}
+          </h2>
+          <pre className="mt-4 max-h-96 overflow-y-auto whitespace-pre-wrap font-sans text-sm leading-7 text-slate-700">
+            {data.geminiBriefing.investorBriefing}
+          </pre>
+          {data.geminiBriefing.recommendedInvestors.length > 0 && (
+            <div className="mt-6">
+              <h3 className="font-semibold text-slate-900">Önerilen yatırımcılar</h3>
+              <ul className="mt-2 space-y-2">
+                {data.geminiBriefing.recommendedInvestors.map((inv) => (
+                  <li
+                    key={inv.investorId ?? inv.fullName}
+                    className="rounded-xl bg-white px-4 py-3 text-sm text-slate-600 shadow-sm"
+                  >
+                    <strong className="text-slate-900">{inv.fullName}</strong> · {inv.sector}{" "}
+                    — Eşleşme: %{inv.matchScore}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      )}
+
       <div className="mt-8 grid gap-5 lg:grid-cols-2">
         <InfoBox
           title="Karar Açıklaması"

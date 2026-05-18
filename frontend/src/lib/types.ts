@@ -42,6 +42,21 @@ export type StartupAnalysisResponse = {
     documentSectionsDetected: string[];
     missingSections: string[];
   };
+
+  geminiBriefing?: {
+    source: "gemini" | "fallback";
+    investorBriefing: string;
+    mentorSummary: string;
+    pitchActions: string;
+    executiveSummary?: string;
+    error?: string;
+    recommendedInvestors: {
+      investorId?: string;
+      fullName: string;
+      sector: string;
+      matchScore: number;
+    }[];
+  };
 };
 
 export type InvestorStartupCard = {

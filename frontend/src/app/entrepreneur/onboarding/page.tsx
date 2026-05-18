@@ -2,31 +2,80 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { mockStartupAnalysis } from "@/lib/mockData";
+import { analyzeStartup } from "@/lib/api";
 import { LoadingAnalysis } from "@/components/ui/LoadingAnalysis";
+
+const SECTORS = [
+  "Finans Teknolojileri (FinTech)",
+  "Sağlık Teknolojileri",
+  "Eğitim Teknolojileri",
+  "E-ticaret ve Pazaryeri",
+  "SaaS (Hizmet olarak Yazılım)",
+  "Yapay Zeka",
+  "Web3 & Blockchain",
+  "Temiz Enerji ve İklim",
+  "Tarım Teknolojileri",
+  "Derin Teknoloji (DeepTech)",
+  "Oyun",
+  "Gayrimenkul Teknolojileri",
+  "Ulaşım ve Lojistik",
+  "Siber Güvenlik",
+];
 
 export default function EntrepreneurOnboardingPage() {
   const router = useRouter();
   const [isLoading, setIsLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const [pitchFile, setPitchFile] = useState<File | null>(null);
 
-  function handleSubmit() {
+  const [startupName, setStartupName] = useState("");
+  const [sector, setSector] = useState(SECTORS[0]);
+  const [stage, setStage] = useState("Tohum (Seed)");
+  const [problem, setProblem] = useState("");
+  const [solution, setSolution] = useState("");
+  const [fundingNeed, setFundingNeed] = useState("");
+  const [hasBudget, setHasBudget] = useState(true);
+
+  async function handleSubmit() {
+    if (!pitchFile) {
+      setError("Lütfen pitch deck dosyası yükleyin (.docx veya .txt).");
+      return;
+    }
+
+    setError(null);
     setIsLoading(true);
 
-    setTimeout(() => {
-      localStorage.setItem(
-        "startupAnalysisResult",
-        JSON.stringify({
-          ...mockStartupAnalysis,
-          pitchDocument: {
-            ...mockStartupAnalysis.pitchDocument,
-            fileName: pitchFile?.name || "pitch_deck.pdf",
-          },
-        })
-      );
+    try {
+      const motivasyon = [
+        `Girişim: ${startupName}`,
+        `Sektör: ${sector}`,
+        `Aşama: ${stage}`,
+        `Problem: ${problem}`,
+        `Çözüm: ${solution}`,
+        `Yatırım ihtiyacı: ${fundingNeed} TL`,
+      ].join("\n");
 
+      const formData = new FormData();
+      formData.append("motivasyon_metni", motivasyon);
+      formData.append("butce_durumu_var_mi", hasBudget ? "1" : "0");
+      formData.append("dosya", pitchFile);
+      if (startupName.trim()) {
+        formData.append("startup_name", startupName.trim());
+      }
+      formData.append("sector", sector);
+
+      const result = await analyzeStartup(formData);
+
+      localStorage.setItem("startupAnalysisResult", JSON.stringify(result));
       router.push("/entrepreneur/result");
-    }, 1500);
+    } catch (err) {
+      setError(
+        err instanceof Error
+          ? err.message
+          : "Backend'e bağlanılamadı. API'nin çalıştığından emin olun (port 8000)."
+      );
+      setIsLoading(false);
+    }
   }
 
   if (isLoading) {
@@ -42,99 +91,108 @@ export default function EntrepreneurOnboardingPage() {
   return (
     <main className="min-h-screen bg-slate-50 px-6 py-10">
       <div className="mx-auto max-w-4xl">
-        <h1 className="text-3xl font-bold text-slate-900">
-          Girişimci Başvuru Formu
-        </h1>
+        <h1 className="text-3xl font-bold text-slate-900">Girişimci Başvuru Formu</h1>
 
         <p className="mt-2 text-slate-600">
-          Bu ekran frontend mock sürümüdür. Backend hazır olunca bu form API’ye
-          bağlanacaktır.
+          Form verileri lokal backend&apos;e gönderilir; duygu analizi, skorlama ve
+          tavsiyeler üretilir.
         </p>
+
+        {error && (
+          <p className="mt-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
+            {error}
+          </p>
+        )}
 
         <div className="mt-8 rounded-3xl bg-white p-6 shadow-sm">
           <div className="grid gap-5">
-            <label className="flex flex-col gap-2">
-              <span className="text-sm font-medium text-slate-700">
-                Girişiminizin adı nedir?
-              </span>
+            <Field label="Girişiminizin adı nedir?">
               <input
-                className="rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-cyan-500"
-                placeholder="AI Health Assistant"
+                value={startupName}
+                onChange={(e) => setStartupName(e.target.value)}
+                className={inputClass}
+                placeholder="Aegis"
               />
-            </label>
+            </Field>
 
-            <label className="flex flex-col gap-2">
-              <span className="text-sm font-medium text-slate-700">
-                Girişiminiz hangi sektörde?
-              </span>
-              <select className="rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-cyan-500">
-                <option>HealthTech</option>
-                <option>FinTech</option>
-                <option>SaaS</option>
-                <option>Cybersecurity</option>
-                <option>Artificial Intelligence</option>
-                <option>CleanTech</option>
+            <Field label="Girişiminiz hangi sektörde?">
+              <select
+                value={sector}
+                onChange={(e) => setSector(e.target.value)}
+                className={inputClass}
+              >
+                {SECTORS.map((s) => (
+                  <option key={s} value={s}>
+                    {s}
+                  </option>
+                ))}
               </select>
-            </label>
+            </Field>
 
-            <label className="flex flex-col gap-2">
-              <span className="text-sm font-medium text-slate-700">
-                Girişiminiz hangi aşamada?
-              </span>
-              <select className="rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-cyan-500">
+            <Field label="Girişiminiz hangi aşamada?">
+              <select
+                value={stage}
+                onChange={(e) => setStage(e.target.value)}
+                className={inputClass}
+              >
                 <option>Fikir Aşaması</option>
-                <option>Tohum Öncesi</option>
-                <option>Tohum</option>
+                <option>Tohum Öncesi (Pre-Seed)</option>
+                <option>Tohum (Seed)</option>
                 <option>Seri A</option>
               </select>
-            </label>
+            </Field>
 
-            <label className="flex flex-col gap-2">
-              <span className="text-sm font-medium text-slate-700">
-                Hangi problemi çözüyorsunuz?
-              </span>
+            <Field label="Hangi problemi çözüyorsunuz?">
               <textarea
-                className="min-h-28 rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-cyan-500"
+                value={problem}
+                onChange={(e) => setProblem(e.target.value)}
+                className={`${inputClass} min-h-28`}
                 placeholder="Problem açıklaması..."
               />
-            </label>
+            </Field>
 
-            <label className="flex flex-col gap-2">
-              <span className="text-sm font-medium text-slate-700">
-                Çözümünüz bu problemi nasıl çözüyor?
-              </span>
+            <Field label="Çözümünüz bu problemi nasıl çözüyor?">
               <textarea
-                className="min-h-28 rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-cyan-500"
+                value={solution}
+                onChange={(e) => setSolution(e.target.value)}
+                className={`${inputClass} min-h-28`}
                 placeholder="Çözüm açıklaması..."
               />
-            </label>
+            </Field>
 
-            <label className="flex flex-col gap-2">
-              <span className="text-sm font-medium text-slate-700">
-                Ne kadar yatırım arıyorsunuz? TL
-              </span>
+            <Field label="Ne kadar yatırım arıyorsunuz? (TL)">
               <input
                 type="number"
-                className="rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-cyan-500"
+                value={fundingNeed}
+                onChange={(e) => setFundingNeed(e.target.value)}
+                className={inputClass}
                 placeholder="500000"
               />
+            </Field>
+
+            <label className="flex items-center gap-3 text-sm text-slate-700">
+              <input
+                type="checkbox"
+                checked={hasBudget}
+                onChange={(e) => setHasBudget(e.target.checked)}
+                className="h-4 w-4 rounded border-slate-300"
+              />
+              Detaylı bütçe planım mevcut
             </label>
 
-            <label className="flex flex-col gap-2">
-              <span className="text-sm font-medium text-slate-700">
-                Pitch deck yükleyiniz
-              </span>
+            <Field label="Pitch deck yükleyiniz (.docx veya .txt)">
               <input
                 type="file"
-                accept=".pdf,.docx,.pptx"
-                className="rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-cyan-500"
+                accept=".docx,.txt"
+                className={inputClass}
                 onChange={(event) => {
                   setPitchFile(event.target.files?.[0] || null);
                 }}
               />
-            </label>
+            </Field>
 
             <button
+              type="button"
               onClick={handleSubmit}
               className="rounded-xl bg-cyan-500 px-5 py-3 font-semibold text-white transition hover:bg-cyan-600"
             >
@@ -144,5 +202,23 @@ export default function EntrepreneurOnboardingPage() {
         </div>
       </div>
     </main>
+  );
+}
+
+const inputClass =
+  "rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-cyan-500";
+
+function Field({
+  label,
+  children,
+}: {
+  label: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <label className="flex flex-col gap-2">
+      <span className="text-sm font-medium text-slate-700">{label}</span>
+      {children}
+    </label>
   );
 }
