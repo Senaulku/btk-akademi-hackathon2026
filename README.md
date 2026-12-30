@@ -7,6 +7,18 @@
 
 ---
 
+> **EN:** An AI-assisted platform that scores startups and matches them with investors. FastAPI + Next.js, a RandomForest model, Turkish BERT sentiment analysis and an optional Gemini briefing. Built by a team of three at the BTK Akademi Hackathon 2026. All data is synthetic.
+
+## My role (Sena Ülkü)
+
+**Synthetic data for the matching and scoring engine**
+
+- Built the startup dataset (90 synthetic startups with strong, average and weak cases) and its Python generator
+- Built the investor dataset (14 synthetic investors, one per sector) and its Python generator
+- Used a local language model (Gemma 2 9B through Ollama) in the generators to write the free-text fields
+
+---
+
 ## İçindekiler
 
 1. [Proje ne yapar?](#proje-ne-yapar)
@@ -18,8 +30,7 @@
 7. [Kullanım (demo akışı)](#kullanım-demo-akışı)
 8. [API endpoint’leri](#api-endpointleri)
 9. [Veri setleri](#veri-setleri)
-10. [GitHub’a yükleme ve linki aktif etme](#githuba-yükleme-ve-linki-aktif-etme)
-11. [Sık karşılaşılan sorunlar](#sık-karşılaşılan-sorunlar)
+10. [Sık karşılaşılan sorunlar](#sık-karşılaşılan-sorunlar)
 
 ---
 
@@ -52,8 +63,8 @@ Platform iki ana kullanıcı tipine hizmet eder: **girişimci** ve **yatırımc�
 | Özellik | Açıklama |
 |--------|----------|
 | Tamamen lokal skorlama | Finansal metrikler veri setinden; jüriye açıklanabilir formüller |
-| 90 gerçek senaryo girişimi | BEST / MID / WORST dağılımı |
-| 14 sektör yatırımcısı | Her biri farklı `preferredSectors` ile |
+| 90 sentetik girişim | BEST / MID / WORST dağılımı |
+| 14 sentetik yatırımcı | Her biri farklı `preferredSectors` ile |
 | Hibrit AI | Hassas skorlar lokal; metin özeti isteğe bağlı Gemini |
 | Frontend ↔ Backend | Mock veri kaldırıldı; canlı API entegrasyonu |
 
@@ -89,7 +100,7 @@ Platform iki ana kullanıcı tipine hizmet eder: **girişimci** ve **yatırımc�
 ## Proje yapısı
 
 ```
-HackathonLokal/
+btk-akademi-hackathon2026/
 ├── main.py                      # FastAPI uygulaması
 ├── skor_motoru.py               # Skor hesaplama
 ├── tavsiye_motoru.py            # Metinsel tavsiyeler
@@ -129,18 +140,15 @@ HackathonLokal/
 ### Adım 1 — Depoyu al
 
 ```bash
-git clone https://github.com/KULLANICI_ADINIZ/btk-akademi-hackathon2026.git
+git clone https://github.com/Senaulku/btk-akademi-hackathon2026.git
 cd btk-akademi-hackathon2026
 ```
-
-> `KULLANICI_ADINIZ` ve repo adını kendi GitHub linkinizle değiştirin.
 
 ### Adım 2 — Backend kurulumu
 
 **Windows (PowerShell):**
 
 ```powershell
-cd d:\HackathonLokal
 py -m pip install -r requirements.txt
 py model_egitimi.py
 ```
@@ -187,7 +195,7 @@ Swagger dokümantasyon: **http://localhost:8000/docs**
 **Yeni bir terminal** açın:
 
 ```powershell
-cd d:\HackathonLokal\frontend
+cd frontend
 npm install
 ```
 
@@ -289,86 +297,6 @@ Etiket: `investmentSimulator.simulatedDecision` içinde **“Cazip”** geçiyor
 
 ---
 
-## GitHub’a yükleme ve linki aktif etme
-
-### 1. GitHub’da yeni repo oluştur
-
-1. https://github.com/new adresine git
-2. Repository name: örn. `btk-akademi-hackathon2026`
-3. **Public** seç (hackathon jürisi görebilsin)
-4. README, .gitignore ekleme — projede zaten var
-5. **Create repository**
-
-### 2. Projeyi ilk kez push et
-
-Proje klasöründe (PowerShell):
-
-```powershell
-cd d:\HackathonLokal
-
-git init
-git add .
-git commit -m "feat: AI girişimci-yatırımcı eşleştirme platformu (BTK Hackathon 2026)"
-
-git branch -M main
-git remote add origin https://github.com/KULLANICI_ADINIZ/btk-akademi-hackathon2026.git
-git push -u origin main
-```
-
-> `KULLANICI_ADINIZ` ve repo adını kendi hesabınıza göre değiştirin.
-
-GitHub kimlik doğrulama: Personal Access Token veya GitHub CLI (`gh auth login`) kullanın.
-
-### 3. README’de linki gösterme
-
-Repo oluşunca aktif linkiniz şu formatta olur:
-
-```text
-https://github.com/KULLANICI_ADINIZ/btk-akademi-hackathon2026
-```
-
-Bu linki:
-
-- Hackathon başvuru formuna
-- Sunumun son slaytına
-- README’nin en üstüne (aşağıdaki gibi) ekleyin
-
-```markdown
-🔗 **Canlı repo:** https://github.com/KULLANICI_ADINIZ/btk-akademi-hackathon2026
-```
-
-### 4. GitHub Pages / canlı demo (isteğe bağlı)
-
-Bu proje **backend gerektirir**; sadece GitHub Pages ile tam çalışmaz. Canlı demo için:
-
-| Bileşen | Önerilen servis |
-|---------|-----------------|
-| Frontend | [Vercel](https://vercel.com) — `frontend` klasörünü deploy et |
-| Backend | [Railway](https://railway.app), [Render](https://render.com) veya Google Cloud Run |
-
-Vercel’de frontend environment:
-
-```env
-NEXT_PUBLIC_API_URL=https://SIZIN-BACKEND-URLINIZ
-```
-
-Hackathon için çoğu zaman **GitHub repo linki + yerel demo (localhost:3000)** yeterlidir.
-
-### 5. Repoyu “aktif” göstermek için
-
-- README’yi doldur (bu dosya)
-- Son commit tarihini güncel tut
-- **About** (sağ panel) → Website: demo video veya Vercel linki
-- Topics ekle: `hackathon`, `fintech`, `fastapi`, `nextjs`, `gemini`, `btk-akademi`
-
-```text
-git add README.md
-git commit -m "docs: detaylı README ve kurulum"
-git push
-```
-
----
-
 ## Sık karşılaşılan sorunlar
 
 | Sorun | Çözüm |
@@ -385,7 +313,7 @@ git push
 ## Lisans ve notlar
 
 - Hackathon sunumu için geliştirilmiştir.
-- Veri setleri sentetik / hackathon amaçlıdır; gerçek yatırım tavsiyesi değildir.
+- Tüm girişim ve yatırımcı verileri sentetiktir, demo için üretilmiştir; gerçek yatırım tavsiyesi değildir.
 - API anahtarlarını paylaşmayın; `.env` dosyalarını commit etmeyin.
 
 ---
