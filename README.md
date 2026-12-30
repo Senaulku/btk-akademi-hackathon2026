@@ -11,11 +11,13 @@
 
 ## My role (Sena Ülkü)
 
-**Synthetic data for the matching and scoring engine**
+**Synthetic data, with contributions across the whole project**
 
 - Built the startup dataset (90 synthetic startups with strong, average and weak cases) and its Python generator
 - Built the investor dataset (14 synthetic investors, one per sector) and its Python generator
 - Used a local language model (Gemma 2 9B through Ollama) in the generators to write the free-text fields
+
+The three of us built the platform together, and I also helped my teammates with the other steps.
 
 ---
 
